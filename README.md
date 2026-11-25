@@ -42,7 +42,15 @@ Recent IT graduate from Ho Chi Minh University of Transport (UTH), focused on bu
 
 <h3>DevOps & Tools</h3>
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,git,vscode,visualstudio,androidstudio,figma" />
+  <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,visualstudio,androidstudio,figma" />
+</p>
+
+<h3>Workflow & Project Management</h3>
+<p>
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
+  <img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" />
+  <img src="https://img.shields.io/badge/Agile-2496ED?style=for-the-badge&logo=agile&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scrum-6DB33F?style=for-the-badge&logo=scrumalliance&logoColor=white" />
 </p>
 
 ###

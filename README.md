@@ -5,7 +5,7 @@
 ###
 
 <p align="left">
-Recent IT graduate from Ho Chi Minh University of Transport (UTH), focused on building <b>RESTful APIs</b>, designing databases, and implementing authentication. Looking for an entry-level <b>Backend Developer</b> role.
+Final-year IT student at Ho Chi Minh City University of Transport (UTH), specializing in Backend Development. I focus on designing reliable relational databases, building secure RESTful APIs, and containerizing services with Docker. Familiar with Agile/Scrum workflows and structured system documentation. Currently seeking a Backend Developer Intern / Fresher opportunity to contribute to real-world systems.
 </p>
 
 ###

@@ -42,7 +42,7 @@ Final-year IT student at Ho Chi Minh City University of Transport (UTH), special
 
 <h3>DevOps & Tools</h3>
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,visualstudio,androidstudio,figma" />
+  <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,visualstudio,figma" />
 </p>
 
 <h3>Workflow & Project Management</h3>
